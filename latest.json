@@ -1,6 +1,11 @@
 {
-  "version": "0.0.0",
-  "notes": "Pas encore disponible",
-  "pub_date": "2026-06-12T00:00:00Z",
-  "platforms": {}
+  "version": "1.0.0",
+  "notes": "InputSlayer v1.0.0",
+  "pub_date": "2026-06-12T00:47:19.370Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/stormz85ia/InputSlayer-releases/releases/download/v1.0.0/InputSlayer_1.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNWxkdHNlZ3JvaExlQjIrK0crNEczb1RBVER1c2FSaDA2cWtjQ25uaHg2OTJkRnFmOFhybk5ZSmVuMlUxdWJvTmVlbGo2TTFxS0xHbEtUWXlWRGVkUUt4QVM2QzJEM3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxMjI1MjMyCWZpbGU6SW5wdXRTbGF5ZXJfMS4wLjBfeDY0LXNldHVwLmV4ZQpKWlZNR1NiT0hsVUJ2VHJaQ051MUE0UE50T3U1MUYzVlRSdEt6SFdXRlM3akV0ZFVIZFdaczhXRzJWMkc2LzY4VnluaTZCbkNlWnpCY01FRG43QmJEQT09Cg=="
+    }
+  }
 }
